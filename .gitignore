@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.key
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build & runtime artifacts
+/public/build
+/public/hot
+/bootstrap/cache/*.php
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*.log
+
+# Testing & IDE / OS
+.phpunit.result.cache
+.DS_Store
+Thumbs.db

@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Resmi Universitas Negeri Nusantara — Kalender Akademik</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- 1. Navbar Responsif -->
+  <header class="sticky top-0 z-40 bg-light-primary text-light-on-primary border-b border-light-tertiary">
+    <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="#beranda" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold rounded-sm">
+        <div class="w-10 h-10 rounded-DEFAULT bg-brand-gold text-on-brand-gold flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">school</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary leading-tight">Universitas Negeri Nusantara</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-primary">Portal Resmi Akademik</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#beranda" data-design-text-token="label-lg" class="font-label text-label-lg text-brand-gold hover:text-light-on-primary transition-colors duration-state-change">Beranda</a>
+        <a href="#sambutan" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary hover:text-brand-gold transition-colors duration-state-change">Profil</a>
+        <a href="#program-studi" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary hover:text-brand-gold transition-colors duration-state-change">Program Studi</a>
+        <a href="#berita" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary hover:text-brand-gold transition-colors duration-state-change">Berita</a>
+        <a href="#kalender-akademik" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary hover:text-brand-gold transition-colors duration-state-change">Kalender Akademik</a>
+        <a href="#fasilitas" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary hover:text-brand-gold transition-colors duration-state-change">Fasilitas</a>
+      </nav>
+
+      <!-- COMPONENT: button-with-icon -->
+      <button
+        data-component-id="button-with-icon"
+        data-component-type="button"
+        data-component-variant="with-icon"
+        type="button"
+        class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-DEFAULT bg-brand-gold text-on-brand-gold font-label text-label-lg hover:bg-light-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary transition-colors duration-state-change ease-state-change shrink-0"
+      >
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+        <span data-design-text-token="label-lg">Portal Admin</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 2. Hero Section -->
+    <section id="beranda" class="relative bg-light-primary text-light-on-primary overflow-hidden">
+      <div class="absolute inset-0">
+        <img
+          src="../../images/hero_campus.jpg"
+          alt="Gedung utama kampus Universitas Negeri Nusantara di pagi hari"
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-light-primary via-light-primary/90 to-light-primary/55"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-page-margin py-section">
+        <div class="max-w-2xl flex flex-col gap-gutter-lg py-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">verified</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Terakreditasi Unggul • Tahun Akademik 2026/2027</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-primary text-balance">
+            Mencetak Generasi Unggul &amp; Berdaya Saing
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-inverse-primary text-pretty max-w-prose">
+            Pusat keunggulan pendidikan tinggi negeri yang memadukan riset inovatif, pengabdian masyarakat, dan tata kelola akademik transparan bagi seluruh civitas akademika.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <!-- COMPONENT: button-primary -->
+            <a
+              href="#kalender-akademik"
+              data-component-id="button-primary"
+              data-component-type="button"
+              data-component-variant="primary"
+              class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-brand-gold text-on-brand-gold font-label text-label-lg hover:bg-light-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary transition-colors duration-state-change ease-state-change"
+            >
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="label-lg">Lihat Kalender Akademik</span>
+            </a>
+
+            <!-- COMPONENT: button-outline -->
+            <a
+              href="#program-studi"
+              data-component-id="button-outline"
+              data-component-type="button"
+              data-component-variant="tertiary"
+              class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT border border-light-inverse-primary bg-light-primary/70 text-light-on-primary font-label text-label-lg hover:bg-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold transition-colors duration-state-change ease-state-change"
+            >
+              <span data-design-text-token="label-lg">Jelajahi Program Studi</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Sambutan Pimpinan -->
+    <section id="sambutan" class="max-w-7xl mx-auto px-page-margin py-section">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl shadow-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+        <div class="md:col-span-4">
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container">
+            <img
+              src="../../images/rector_portrait.jpg"
+              alt="Potret Prof. Dr. Ir. Hendrawan Kusuma, M.Sc., Rektor Universitas Negeri Nusantara"
+              class="w-full h-80 object-cover object-top"
+            />
+          </div>
+        </div>
+
+        <div class="md:col-span-8 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm text-light-secondary">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">format_quote</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wide">Sambutan Pimpinan Universitas</span>
+          </div>
+
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary text-balance">
+            Membangun Ekosistem Keilmuan yang Adaptif dan Berintegritas
+          </h2>
+
+          <blockquote data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose">
+            "Selamat datang di portal resmi Universitas Negeri Nusantara. Melalui transformasi digital layanan akademik, kami memastikan mahasiswa, dosen, dan masyarakat memperoleh akses informasi kurikulum, riset, serta kalender akademik secara akurat dan tepat waktu."
+          </blockquote>
+
+          <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Prof. Dr. Ir. Hendrawan Kusuma, M.Sc.</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Rektor Universitas Negeri Nusantara</span>
+            </div>
+            <div class="h-1 w-16 rounded-full bg-brand-gold" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Berita & Pengumuman -->
+    <section id="berita" class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Berita &amp; Pengumuman</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Informasi terkini seputar kegiatan kampus dan pengumuman resmi akademik.</p>
+          </div>
+          <a href="#berita" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Arsip Berita</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-lg items-start">
+          <!-- 3 Kolom Kartu Berita -->
+          <div class="col-span-8 grid grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Berita 1 -->
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="flex flex-col bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm h-full"
+            >
+              <img src="../../images/news_1.jpg" alt="Mahasiswa berdiskusi dalam seminar riset" class="w-full h-40 object-cover" />
+              <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary tabular-nums">18 Desember 2026</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">UNN Raih Hibah Riset Nasional Bidang Energi Terbarukan</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Tim peneliti lintas fakultas memperoleh pendanaan riset strategis untuk pengembangan panel surya efisiensi tinggi.</p>
+              </div>
+            </article>
+
+            <!-- Berita 2 -->
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="flex flex-col bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm h-full"
+            >
+              <img src="../../images/news_2.jpg" alt="Simposium akademik internasional di aula universitas" class="w-full h-40 object-cover" />
+              <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary tabular-nums">12 Desember 2026</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Simposium Internasional Pendidikan Tinggi Asia Tenggara</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Sebanyak 24 universitas mitra menghadiri forum kolaborasi kurikulum Merdeka Belajar di kampus terpadu.</p>
+              </div>
+            </article>
+
+            <!-- Berita 3 -->
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="flex flex-col bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm h-full"
+            >
+              <img src="../../images/news_3.jpg" alt="Mahasiswa teknik mempresentasikan prototipe robotika" class="w-full h-40 object-cover" />
+              <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary tabular-nums">05 Desember 2026</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Tim Robotika Mahasiswa Juara Umum Kontes Nasional</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Inovasi robot penyelamat otonom karya mahasiswa Fakultas Teknik berhasil menyisihkan 40 perguruan tinggi.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Daftar Pengumuman Penting -->
+          <aside class="col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+            <div class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Pengumuman Penting</h3>
+              <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">campaign</span>
+            </div>
+
+            <ul class="flex flex-col gap-gutter-md">
+              <li class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="self-start px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums">22 Des 2026</span>
+                <a href="#kalender-akademik" data-design-text-token="title-md" class="font-title text-title-md text-light-primary hover:text-light-secondary transition-colors duration-state-change">Jadwal Pengisian KRS Semester Genap 2026/2027</a>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Mahasiswa wajib melakukan konsultasi PA sebelum akses portal SIAKAD dibuka.</p>
+              </li>
+              <li class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="self-start px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm tabular-nums">15 Des 2026</span>
+                <a href="#kalender-akademik" data-design-text-token="title-md" class="font-title text-title-md text-light-primary hover:text-light-secondary transition-colors duration-state-change">Pendaftaran Beasiswa Unggulan Semester Genap</a>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Pengajuan berkas dibuka hingga 20 Januari 2027 melalui Biro Kemahasiswaan.</p>
+              </li>
+              <li class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="self-start px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-label text-label-sm tabular-nums">08 Des 2026</span>
+                <a href="#kalender-akademik" data-design-text-token="title-md" class="font-title text-title-md text-light-primary hover:text-light-secondary transition-colors duration-state-change">Tata Tertib Ujian Akhir Semester Ganjil</a>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Kartu peserta ujian wajib dicetak dan disahkan oleh bagian akademik fakultas.</p>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Visi & Misi -->
+    <section id="visi-misi" class="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-xs max-w-2xl">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Visi &amp; Misi Universitas</h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Komitmen institusi dalam penyelenggaraan tridarma perguruan tinggi yang bermutu.</p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-lg items-stretch">
+        <!-- Kartu Visi -->
+        <article class="bg-light-primary text-light-on-primary rounded-md p-gutter-xl flex flex-col gap-gutter-md shadow-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-10 h-10 rounded-DEFAULT bg-brand-gold text-on-brand-gold flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">visibility</span>
+            </div>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Visi</h3>
+          </div>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-inverse-primary text-pretty">
+            "Menjadi universitas negeri rujukan nasional dan bereputasi internasional dalam pengembangan ilmu pengetahuan, teknologi, dan humaniora yang berlandaskan nilai kebangsaan pada tahun 2035."
+          </p>
+        </article>
+
+        <!-- Kartu Misi -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md shadow-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-10 h-10 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">flag</span>
+            </div>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Misi</h3>
+          </div>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md">Menyelenggarakan pendidikan tinggi berkualitas yang adaptif terhadap perkembangan global.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md">Menghasilkan riset inovatif dan publikasi bereputasi yang berdampak langsung bagi masyarakat.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md">Mewujudkan tata kelola universitas yang transparan, akuntabel, dan inklusif.</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Program Studi -->
+    <section id="program-studi" class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Program Studi Unggulan</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Pilihan jenjang diploma, sarjana, dan pascasarjana terakreditasi unggul.</p>
+          </div>
+          <a href="#program-studi" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Lihat Semua 42 Prodi</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Prodi 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">S1</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Fakultas Teknik</span>
+              </header>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Teknik Informatika</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Fokus pada rekayasa perangkat lunak, kecerdasan buatan, dan keamanan siber.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <a href="#program-studi" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Info Program</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Prodi 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">S1</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Fakultas Ekonomi &amp; Bisnis</span>
+              </header>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Akuntansi Sektor Publik</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Membekali kompetensi audit, tata kelola keuangan negara, dan analisis fiskal modern.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <a href="#program-studi" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Info Program</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Prodi 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">D3</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sekolah Vokasi</span>
+              </header>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Manajemen Informatika</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Pendidikan vokasi terapan untuk pengembangan sistem informasi dan basis data industri.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <a href="#program-studi" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Info Program</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Prodi 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">S1</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Fakultas Kedokteran</span>
+              </header>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Pendidikan Dokter</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Kurikulum klinis terintegrasi rumah sakit pendidikan berstandar nasional.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <a href="#program-studi" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Info Program</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Prodi 5 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-full bg-purple-badge-container text-on-purple-badge-container font-label text-label-md">S2</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sekolah Pascasarjana</span>
+              </header>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Administrasi Publik</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Kajian kebijakan publik, inovasi birokrasi, dan tata kelola pemerintahan daerah.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <a href="#program-studi" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Info Program</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Prodi 6 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-full bg-purple-badge-container text-on-purple-badge-container font-label text-label-md">S2</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sekolah Pascasarjana</span>
+              </header>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Ilmu Lingkungan</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Riset multidisiplin pengelolaan sumber daya alam dan pembangunan berkelanjutan.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <a href="#program-studi" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Info Program</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Fasilitas -->
+    <section id="fasilitas" class="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-xs max-w-2xl">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Fasilitas Kampus</h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Sarana penunjang pembelajaran, riset, dan kegiatan kemahasiswaan berstandar modern.</p>
+      </div>
+
+      <div class="grid grid-cols-4 gap-gutter-lg items-stretch">
+        <!-- Fasilitas 1 -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col h-full">
+          <img src="../../images/facility_library.jpg" alt="Perpustakaan Pusat Universitas Negeri Nusantara" class="w-full h-44 object-cover" />
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Perpustakaan</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Akses 120.000+ koleksi cetak, jurnal internasional, dan ruang diskusi tenang.</p>
+          </div>
+        </article>
+
+        <!-- Fasilitas 2 -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col h-full">
+          <img src="../../images/facility_lab.jpg" alt="Laboratorium Terpadu Sains dan Komputer" class="w-full h-44 object-cover" />
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Laboratorium</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Fasilitas praktikum komputasi, biomedis, dan rekayasa material terakreditasi.</p>
+          </div>
+        </article>
+
+        <!-- Fasilitas 3 -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col h-full">
+          <img src="../../images/facility_auditorium.jpg" alt="Auditorium Utama Graha Nusantara" class="w-full h-44 object-cover" />
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Auditorium</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Gedung pertunjukan dan upacara wisuda berkapasitas 2.500 tamu undangan.</p>
+          </div>
+        </article>
+
+        <!-- Fasilitas 4 -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col h-full">
+          <img src="../../images/facility_sports.jpg" alt="Area Olahraga dan Lintasan Atletik Kampus" class="w-full h-44 object-cover" />
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Area Olahraga</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Stadion atletik, lapangan tenis, dan gelanggang olahraga tertutup untuk mahasiswa.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 8. Modul Khusus — Kalender Akademik (academic_events) -->
+    <section id="kalender-akademik" class="bg-light-surface-container-low border-t border-light-outline-variant py-section">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Kalender Akademik</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Jadwal resmi kegiatan akademik mahasiswa dan dosen berdasarkan semester aktif.</p>
+          </div>
+          <span id="event-count-label" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">Menampilkan 6 agenda</span>
+        </div>
+
+        <!-- Bar Filter Dropdown Semester & Tab Kategori -->
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-wrap items-end justify-between gap-gutter-lg shadow-sm">
+          <!-- COMPONENT: select-native -->
+          <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs w-72">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Pilih Semester</span>
+            <select id="semester-select" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary">
+              <option value="2026-ganjil" selected data-design-text-token="body-md">2026/2027 Ganjil</option>
+              <option value="2026-genap" data-design-text-token="body-md">2026/2027 Genap</option>
+            </select>
+          </label>
+
+          <!-- COMPONENT: tabs-horizontal -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Filter Kategori</span>
+            <div id="category-tablist" role="tablist" aria-label="Filter kategori kalender akademik" class="flex flex-wrap items-center gap-gutter-sm">
+              <button role="tab" type="button" data-category="Semua" aria-selected="true" class="category-tab px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold">
+                <span data-design-text-token="label-lg">Semua</span>
+              </button>
+              <button role="tab" type="button" data-category="KRS" aria-selected="false" class="category-tab px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-lg hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg">KRS</span>
+              </button>
+              <button role="tab" type="button" data-category="Kuliah" aria-selected="false" class="category-tab px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-lg hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg">Kuliah</span>
+              </button>
+              <button role="tab" type="button" data-category="Ujian" aria-selected="false" class="category-tab px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-lg hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg">Ujian</span>
+              </button>
+              <button role="tab" type="button" data-category="Libur" aria-selected="false" class="category-tab px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-lg hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg">Libur</span>
+              </button>
+              <button role="tab" type="button" data-category="Wisuda" aria-selected="false" class="category-tab px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-lg hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg">Wisuda</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Daftar Agenda Akademik -->
+        <div id="academic-events-list" class="grid grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Item 1: 2026-ganjil / KRS -->
+          <article class="event-card flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm" data-semester="2026-ganjil" data-category="KRS">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="inline-flex items-center gap-gutter-xs text-light-primary font-mono text-mono-md tabular-nums">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">date_range</span>
+                  <span data-design-text-token="mono-md">10 – 21 Agustus 2026</span>
+                </div>
+                <span data-component-id="badge-krs" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-label text-label-md">
+                  <span data-design-text-token="label-md">KRS</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Pengisian &amp; Persetujuan Kartu Rencana Studi (KRS)</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Mahasiswa aktif mengisi rencana mata kuliah dan melakukan bimbingan daring dengan Dosen Pembimbing Akademik.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Portal SIAKAD Daring &amp; Ruang Dosen PA</span>
+            </div>
+          </article>
+
+          <!-- Item 2: 2026-ganjil / Kuliah -->
+          <article class="event-card flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm" data-semester="2026-ganjil" data-category="Kuliah">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="inline-flex items-center gap-gutter-xs text-light-primary font-mono text-mono-md tabular-nums">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">date_range</span>
+                  <span data-design-text-token="mono-md">31 Agustus – 18 Desember 2026</span>
+                </div>
+                <span data-component-id="badge-kuliah" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+                  <span data-design-text-token="label-md">Kuliah</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Masa Perkuliahan Aktif Semester Ganjil</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Pelaksanaan perkuliahan tatap muka, praktikum laboratorium, dan pembelajaran terstruktur selama 16 minggu efektif.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Seluruh Gedung Kuliah Fakultas</span>
+            </div>
+          </article>
+
+          <!-- Item 3: 2026-ganjil / Ujian -->
+          <article class="event-card flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm" data-semester="2026-ganjil" data-category="Ujian">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="inline-flex items-center gap-gutter-xs text-light-primary font-mono text-mono-md tabular-nums">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">date_range</span>
+                  <span data-design-text-token="mono-md">19 – 30 Oktober 2026</span>
+                </div>
+                <span data-component-id="badge-ujian" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-md">
+                  <span data-design-text-token="label-md">Ujian</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Ujian Tengah Semester (UTS) Ganjil</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Evaluasi capaian pembelajaran paruh semester secara tertulis dan berbasis proyek sesuai jadwal program studi.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Ruang Ujian Fakultas &amp; Lab Komputer</span>
+            </div>
+          </article>
+
+          <!-- Item 4: 2026-ganjil / Ujian -->
+          <article class="event-card flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm" data-semester="2026-ganjil" data-category="Ujian">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="inline-flex items-center gap-gutter-xs text-light-primary font-mono text-mono-md tabular-nums">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">date_range</span>
+                  <span data-design-text-token="mono-md">21 – 31 Desember 2026</span>
+                </div>
+                <span data-component-id="badge-ujian" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-md">
+                  <span data-design-text-token="label-md">Ujian</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Ujian Akhir Semester (UAS) Ganjil</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Penilaian akhir semester untuk seluruh mata kuliah teori dan praktik dengan syarat kehadiran minimal 75%.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Gedung Ujian Terpadu</span>
+            </div>
+          </article>
+
+          <!-- Item 5: 2026-ganjil / Wisuda -->
+          <article class="event-card flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm" data-semester="2026-ganjil" data-category="Wisuda">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="inline-flex items-center gap-gutter-xs text-light-primary font-mono text-mono-md tabular-nums">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">date_range</span>
+                  <span data-design-text-token="mono-md">28 November 2026</span>
+                </div>
+                <span data-component-id="badge-wisuda" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-purple-badge-container text-on-purple-badge-container font-label text-label-md">
+                  <span data-design-text-token="label-md">Wisuda</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Upacara Wisuda Periode I Tahun Akademik 2026/2027</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Sidang senat terbuka pengukuhan lulusan program Diploma, Sarjana, dan Pascasarjana Universitas Negeri Nusantara.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Auditorium Utama Graha Nusantara</span>
+            </div>
+          </article>
+
+          <!-- Item 6: 2026-ganjil / Libur -->
+          <article class="event-card flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm" data-semester="2026-ganjil" data-category="Libur">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="inline-flex items-center gap-gutter-xs text-light-primary font-mono text-mono-md tabular-nums">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">date_range</span>
+                  <span data-design-text-token="mono-md">02 – 16 Januari 2027</span>
+                </div>
+                <span data-component-id="badge-libur" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md">
+                  <span data-design-text-token="label-md">Libur</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Libur Akhir Semester Ganjil</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Jeda perkuliahan antar-semester sembari menunggu penerbitan Kartu Hasil Studi (KHS) resmi.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Seluruh Lingkungan Kampus</span>
+            </div>
+          </article>
+
+          <!-- Semester Genap Items (hidden initially until 2026-genap selected) -->
+          <article class="event-card flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm" data-semester="2026-genap" data-category="KRS" hidden>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="inline-flex items-center gap-gutter-xs text-light-primary font-mono text-mono-md tabular-nums">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">date_range</span>
+                  <span data-design-text-token="mono-md">25 Januari – 05 Februari 2027</span>
+                </div>
+                <span data-component-id="badge-krs" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-label text-label-md">
+                  <span data-design-text-token="label-md">KRS</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Registrasi Ulang &amp; Pengisian KRS Semester Genap</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Pembayaran UKT dan penyusunan rencana studi semester genap melalui portal SIAKAD.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Portal SIAKAD Daring</span>
+            </div>
+          </article>
+
+          <article class="event-card flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm" data-semester="2026-genap" data-category="Kuliah" hidden>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="inline-flex items-center gap-gutter-xs text-light-primary font-mono text-mono-md tabular-nums">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">date_range</span>
+                  <span data-design-text-token="mono-md">15 Februari – 04 Juni 2027</span>
+                </div>
+                <span data-component-id="badge-kuliah" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+                  <span data-design-text-token="label-md">Kuliah</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Masa Perkuliahan Aktif Semester Genap</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Kegiatan perkuliahan reguler, seminar tugas akhir, dan Kuliah Kerja Nyata (KKN).</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Seluruh Gedung Kuliah Fakultas</span>
+            </div>
+          </article>
+
+          <article class="event-card flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm" data-semester="2026-genap" data-category="Ujian" hidden>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="inline-flex items-center gap-gutter-xs text-light-primary font-mono text-mono-md tabular-nums">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">date_range</span>
+                  <span data-design-text-token="mono-md">14 – 25 Juni 2027</span>
+                </div>
+                <span data-component-id="badge-ujian" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-md">
+                  <span data-design-text-token="label-md">Ujian</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Ujian Akhir Semester (UAS) Genap</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Evaluasi akhir semester genap bagi seluruh mahasiswa program diploma dan sarjana.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Gedung Ujian Terpadu</span>
+            </div>
+          </article>
+
+          <article class="event-card flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg gap-gutter-md shadow-sm" data-semester="2026-genap" data-category="Wisuda" hidden>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="inline-flex items-center gap-gutter-xs text-light-primary font-mono text-mono-md tabular-nums">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">date_range</span>
+                  <span data-design-text-token="mono-md">24 Juli 2027</span>
+                </div>
+                <span data-component-id="badge-wisuda" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-purple-badge-container text-on-purple-badge-container font-label text-label-md">
+                  <span data-design-text-token="label-md">Wisuda</span>
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Upacara Wisuda Periode II Tahun Akademik 2026/2027</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Pelantikan lulusan semester genap beserta pemberian penghargaan lulusan terbaik universitas.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">Auditorium Utama Graha Nusantara</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty State -->
+        <div id="events-empty-state" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl text-center flex flex-col items-center gap-gutter-sm" hidden>
+          <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant" aria-hidden="true">event_busy</span>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Belum ada agenda untuk kategori ini pada semester terpilih.</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Silakan pilih tab "Semua" atau ganti periode semester di atas.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Footer -->
+  <footer class="bg-light-primary text-light-on-primary pt-section-sm pb-gutter-lg">
+    <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-tertiary">
+        <div class="col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-10 h-10 rounded-DEFAULT bg-brand-gold text-on-brand-gold flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">school</span>
+            </div>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary">Universitas Negeri Nusantara</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-primary max-w-prose">
+            Jl. Pendidikan Raya No. 1, Kompleks Kampus Terpadu, Sleman, Daerah Istimewa Yogyakarta 55281
+          </p>
+          <div class="flex flex-col gap-gutter-xs font-body text-body-md text-light-inverse-primary">
+            <span data-design-text-token="body-md" class="tabular-nums">Telepon: (0274) 551-2000</span>
+            <span data-design-text-token="body-md">Email: humas@unn.ac.id</span>
+          </div>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-brand-gold">Tautan Cepat</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-inverse-primary">
+            <li><a href="#beranda" class="hover:text-brand-gold transition-colors duration-state-change">Beranda</a></li>
+            <li><a href="#sambutan" class="hover:text-brand-gold transition-colors duration-state-change">Profil Pimpinan</a></li>
+            <li><a href="#program-studi" class="hover:text-brand-gold transition-colors duration-state-change">Program Studi</a></li>
+            <li><a href="#kalender-akademik" class="hover:text-brand-gold transition-colors duration-state-change">Kalender Akademik</a></li>
+            <li><a href="#fasilitas" class="hover:text-brand-gold transition-colors duration-state-change">Fasilitas Kampus</a></li>
+          </ul>
+        </div>
+
+        <div class="col-span-4 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-brand-gold">Media Sosial Resmi</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-primary">Ikuti pembaruan resmi penerimaan mahasiswa dan agenda riset UNN.</p>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <a href="#beranda" aria-label="Instagram Universitas Negeri Nusantara" class="w-10 h-10 rounded-DEFAULT bg-light-tertiary text-light-on-primary flex items-center justify-center hover:bg-brand-gold hover:text-on-brand-gold transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+            </a>
+            <a href="#beranda" aria-label="YouTube Universitas Negeri Nusantara" class="w-10 h-10 rounded-DEFAULT bg-light-tertiary text-light-on-primary flex items-center justify-center hover:bg-brand-gold hover:text-on-brand-gold transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_display</span>
+            </a>
+            <a href="#beranda" aria-label="Situs Web Resmi Universitas Negeri Nusantara" class="w-10 h-10 rounded-DEFAULT bg-light-tertiary text-light-on-primary flex items-center justify-center hover:bg-brand-gold hover:text-on-brand-gold transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between gap-gutter-md font-body text-body-md text-light-inverse-primary">
+        <span data-design-text-token="body-md">&copy; 2026 Universitas Negeri Nusantara. Seluruh hak cipta dilindungi undang-undang.</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Aksesibilitas &amp; Standar IMK</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var semesterSelect = document.getElementById('semester-select');
+      var categoryTabs = document.querySelectorAll('.category-tab');
+      var eventCards = document.querySelectorAll('.event-card');
+      var emptyState = document.getElementById('events-empty-state');
+      var countLabel = document.getElementById('event-count-label');
+      var activeCategory = 'Semua';
+
+      function filterEvents() {
+        var selectedSemester = semesterSelect.value;
+        var visibleCount = 0;
+
+        eventCards.forEach(function (card) {
+          var cardSem = card.getAttribute('data-semester');
+          var cardCat = card.getAttribute('data-category');
+          var matchSem = cardSem === selectedSemester;
+          var matchCat = activeCategory === 'Semua' || cardCat === activeCategory;
+
+          if (matchSem && matchCat) {
+            card.removeAttribute('hidden');
+            visibleCount++;
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+
+        countLabel.textContent = 'Menampilkan ' + visibleCount + ' agenda';
+        if (visibleCount === 0) {
+          emptyState.removeAttribute('hidden');
+        } else {
+          emptyState.setAttribute('hidden', '');
+        }
+      }
+
+      semesterSelect.addEventListener('change', filterEvents);
+
+      categoryTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeCategory = tab.getAttribute('data-category');
+          categoryTabs.forEach(function (t) {
+            var isSelected = t === tab;
+            t.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            if (isSelected) {
+              t.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+              t.classList.add('bg-light-primary', 'text-light-on-primary');
+            } else {
+              t.classList.remove('bg-light-primary', 'text-light-on-primary');
+              t.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+            }
+          });
+          filterEvents();
+        });
+      });
+
+      filterEvents();
+    })();
+  </script>
+</body>
+</html>
