@@ -1,87 +1,52 @@
-# Prompt Desain UI — MCP Stitch
+# Prompt Desain Google Stitch
 
-Gunakan prompt di bawah ini pada **MCP Stitch** untuk menghasilkan rancangan antarmuka **Portal Universitas Negeri — Modul Kalender Akademik**. Simpan hasil ekspor desain ke folder `design/`.
+**Project 1:** Portal Institusi Universitas Negeri Nusantara  
+**Modul Khusus:** Kalender Akademik dengan Filter Semester (`academic_events`)  
+**Proyek Stitch:** https://stitch.google.com/projects/14712133591625532714
 
-> **Catatan:** Sesuaikan placeholder `[Nama Universitas Negeri]` dan logo/lambang apabila sudah memiliki identitas kampus resmi.
-
----
-
-## Prompt Utama (Desktop 1440px)
-
-```text
-Desain antarmuka web modern, formal, tepercaya, dan ramah pengguna (berorientasi prinsip Interaksi Manusia dan Komputer / IMK) untuk "Portal Universitas Negeri" dengan fokus utama pada halaman "Kalender Akademik" dalam Bahasa Indonesia.
-
-Identitas Visual:
-- Gaya: Clean academic portal, editorial, lapang (generous whitespace), rapi, tidak terlalu ramai.
-- Warna utama: Biru Tua Akademik (#0F2A4A) untuk header/elemen otoritatif, Aksen Emas/Amber Hangat (#D99B26) secukupnya untuk highlight semester aktif & penanda penting, Latar Netral Terang (#F8FAFC), Kartu Putih (#FFFFFF) dengan border halus (#E2E8F0), Teks utama (#0F172A), Teks sekunder (#475569).
-- Pastikan seluruh teks memenuhi kontras minimal WCAG 2.1 AA (4.5:1).
-- Tipografi: Sans-serif modern yang sangat mudah dibaca (mis. Plus Jakarta Sans atau Inter) dengan angka tabular untuk tanggal.
-- Radius sudut konsisten (8px–12px), bayangan sangat halus (subtle elevation).
-
-Struktur Halaman Kalender Akademik (Desktop):
-1. Top Navbar Institusi:
-   - Kiri: Placeholder lambang + teks "Portal Universitas Negeri" dan subjudul kecil "Layanan Informasi Akademik".
-   - Kanan: Navigasi ringkas (Beranda, Kalender Akademik [aktif dengan garis bawah aksen], Pengumuman, Kontak).
-2. Hero / Header Modul:
-   - Breadcrumb: Beranda / Kalender Akademik.
-   - Judul utama: "Kalender Akademik".
-   - Deskripsi singkat 1 kalimat.
-   - Badge penanda semester aktif (contoh: "Semester Ganjil 2026/2027 • Berjalan").
-   - Tombol sekunder "Cetak Jadwal" di sisi kanan.
-3. Ringkasan Cepat (3 Kartu Statistik/Info Horizontal):
-   - Kartu 1: Total Agenda Semester Terpilih (angka besar + konteks).
-   - Kartu 2: Sedang Berlangsung (nama kegiatan aktif + rentang tanggal).
-   - Kartu 3: Agenda Terdekat Berikutnya (judul + hitung mundur hari).
-4. Panel Filter & Pencarian (Sticky atau menonjol di atas daftar):
-   - Input pencarian kata kunci dengan ikon kaca pembesar ("Cari kegiatan, mis. KRS, UTS, Wisuda...").
-   - Dropdown Tahun Akademik (contoh: 2026/2027, 2025/2026).
-   - Kontrol Filter Semester berbentuk segmented button / tabs yang sangat jelas: "Semua", "Ganjil", "Genap", "Antara".
-   - Filter Kategori berbentuk chips dengan ikon/label teks (bukan warna saja): Semua, Registrasi, Perkuliahan, Ujian, Libur, Wisuda, Lainnya.
-   - Indikator jumlah hasil ("Menampilkan 12 kegiatan") dan tombol teks "Reset Filter".
-5. Konten Utama — Timeline / Daftar Kalender Akademik:
-   - Dikelompokkan per bulan (contoh: "Agustus 2026", "September 2026").
-   - Setiap item/baris kegiatan (academic_events) menampilkan:
-     - Blok tanggal ringkas di kiri (tanggal mulai–selesai + durasi hari, mis. "10–14 Agu • 5 hari").
-     - Judul kegiatan yang tegas, cuplikan deskripsi 1 baris, dan metadata lokasi/unit (opsional).
-     - Badge Kategori (warna lembut + ikon + teks jelas).
-     - Badge Semester ("Ganjil").
-     - Indikator Status Waktu ("Berlangsung", "Akan Datang", atau "Selesai").
-     - Tombol/ikon "Detail" yang membuka modal/drawer detail kegiatan.
-6. Footer Institusi:
-   - Identitas Universitas Negeri, alamat placeholder, tautan akademik penting, dan catatan hak cipta.
-```
+> Hasil ekspor desain tersimpan di folder `design/` (`DESIGN.md`, `tailwind.config.js`, `screens/portal-desktop/PortalUniversitasDesktop.html`, dan `screens/portal-mobile/PortalUniversitasMobile.html`).
 
 ---
 
-## Prompt Variasi: Modal Detail Kegiatan & Empty State
+## Identitas Visual & Palet Warna
 
-```text
-Buatkan 2 variasi state tambahan untuk halaman "Kalender Akademik" Portal Universitas Negeri dengan gaya visual yang identik:
-1. Modal Detail Agenda (overlay halus): menampilkan judul kegiatan, badge kategori + semester + status waktu, rentang tanggal lengkap, durasi, lokasi/unit pelaksana, deskripsi lengkap, tombol "Tutup" yang jelas, dan penekanan fokus keyboard yang rapi.
-2. Empty State: ditampilkan saat kombinasi filter dan pencarian tidak menemukan kegiatan; berisi ilustrasi kalender minimalis, pesan "Tidak ada agenda akademik yang cocok", saran mencoba kata kunci atau semester lain, dan tombol utama "Reset Filter".
-```
+| Peran | Warna | Keterangan |
+| :--- | :--- | :--- |
+| **Utama (Primary)** | `#0F2A4A` | Biru tua akademik — navbar, hero, kartu visi, footer |
+| **Aksen (Gold Accent)** | `#D4A017` | Emas hangat — tombol CTA, tombol **Portal Admin**, highlight agenda |
+| **Latar (Surface)** | `#F8FAFC` / `#FFFFFF` | Latar putih / abu-abu sangat muda untuk keterbacaan optimal |
+| **Teks Utama** | `#1A1C1E` | Teks gelap berkontras tinggi (WCAG 2.1 AA) |
+| **Viewport** | Desktop `1366px` & Mobile `360px` | Tanpa *horizontal overflow* di lebar mobile `360px` |
 
 ---
 
-## Prompt Variasi: Tampilan Mobile (390px)
+## Prompt Awal (Generasi Pertama)
 
 ```text
-Adaptasikan halaman "Kalender Akademik" Portal Universitas Negeri ke ukuran layar mobile (390px) dengan gaya visual yang identik:
-- Header ringkas dengan tombol menu hamburger.
-- Header judul dan badge semester aktif tersusun vertikal.
-- Kartu ringkasan dapat digulir horizontal (horizontal snap) atau tersusun rapi 1 kolom.
-- Input pencarian penuh selebar layar, ditambah tombol "Filter" yang membuka bottom sheet / drawer untuk memilih Tahun Akademik, Semester (Ganjil/Genap/Antara), dan Kategori.
-- Tampilkan chip filter aktif di bawah search bar agar status filter selalu terlihat.
-- Daftar agenda dalam kartu vertikal yang mudah disentuh (touch target minimal 44x44px), tanpa tabel yang memaksa scroll horizontal.
+Buatkan desain antarmuka web modern, bersih, dan responsif untuk Portal Resmi Universitas Negeri (desktop 1366px dan mobile 360px). Gunakan gaya profesional akademik dengan palet warna utama biru tua (#0F2A4A), aksen emas hangat (#D4A017), latar putih/abu-abu sangat muda (#F8FAFC), dan teks gelap berkontras tinggi.
+
+Halaman publik harus memuat bagian berikut secara berurutan:
+1. Navbar responsif dengan logo universitas, tautan navigasi (Beranda, Profil, Program Studi, Berita, Kalender Akademik, Fasilitas), dan tombol "Portal Admin".
+2. Hero Section: Banner kampus dengan judul utama "Mencetak Generasi Unggul & Berdaya Saing", subjudul singkat, dan dua tombol CTA ("Lihat Kalender Akademik" dan "Jelajahi Program Studi").
+3. Sambutan Pimpinan: Foto rektor di kiri, kutipan sambutan singkat dan nama/jabatan di kanan.
+4. Berita & Pengumuman: Grid 3 kolom kartu berita (gambar, tanggal, judul, ringkasan) di samping atau di bawah daftar pengumuman penting dengan badge tanggal.
+5. Visi & Misi: Dua kartu sejajar yang bersih untuk Visi dan Misi universitas.
+6. Program Studi: Grid kartu fakultas/program studi unggulan (jenjang D3/S1/S2, nama prodi, ringkasan singkat).
+7. Fasilitas: Grid foto dengan keterangan fasilitas kampus (Perpustakaan, Laboratorium, Auditorium, Area Olahraga).
+8. Modul Khusus — Kalender Akademik (academic_events):
+   - Dilengkapi bar filter dropdown "Pilih Semester" (contoh: 2026/2027 Ganjil, 2026/2027 Genap) dan tab filter kategori (Semua, KRS, Kuliah, Ujian, Libur, Wisuda).
+   - Daftar agenda akademik dalam tampilan kartu/timeline yang rapi, menampilkan rentang tanggal, judul kegiatan, badge kategori berwarna, lokasi, dan deskripsi singkat.
+9. Footer: Alamat kampus, kontak, tautan cepat, ikon media sosial, dan hak cipta.
+
+Pastikan tata letak tidak memiliki horizontal overflow pada lebar mobile 360px dan semua teks mudah dibaca.
 ```
 
 ---
 
 ## Checklist Evaluasi Desain (IMK)
 
-Setelah hasil ekspor masuk ke `design/`, periksa hal berikut sebelum implementasi ke Blade + Tailwind:
-- [ ] Kontras warna teks dan badge memenuhi WCAG 2.1 AA (≥4.5:1).
-- [ ] Filter semester menonjol, mudah ditemukan dalam 2 detik pertama.
-- [ ] Kategori dan status tidak hanya dibedakan oleh warna (ada teks/ikon).
-- [ ] Touch target di mobile minimal 44×44px.
-- [ ] Semua komponen realistis untuk diimplementasikan menggunakan Blade + Tailwind CSS + Alpine.js.
+- [x] Palet warna sesuai spesifikasi (`#0F2A4A`, `#D4A017`, `#F8FAFC`, `#FFFFFF`).
+- [x] 9 bagian portal hadir berurutan pada desktop (`1366px`) dan mobile (`360px`-safe).
+- [x] Filter semester (`Pilih Semester`) dan tab kategori (`Semua`, `KRS`, `Kuliah`, `Ujian`, `Libur`, `Wisuda`) jelas dan disertai label teks.
+- [x] Tersedia *empty state* ketika kombinasi filter tidak menghasilkan agenda.
+- [x] Kontras teks, navigasi keyboard, dan komponen realistis untuk Blade + Tailwind CSS + Alpine.js.
